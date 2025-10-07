@@ -1,0 +1,230 @@
+.placeorder {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 50px;
+  margin-top: 100px;
+  padding: 0 20px;
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 80px;
+}
+
+.placeorder-left {
+  flex: 1;
+  max-width: 600px;
+  background: #fff;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.placeorder-left .title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 28px;
+  padding-bottom: 16px;
+  border-bottom: 3px solid #667eea;
+}
+
+.placeorder-left input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 15px;
+  margin-bottom: 16px;
+  transition: all 0.3s ease;
+  outline: none;
+  font-family: inherit;
+  background: #fafafa;
+}
+
+.placeorder-left input:focus {
+  border-color: #667eea;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.placeorder-left input::placeholder {
+  color: #999;
+}
+
+.multi-fields {
+  display: flex;
+  gap: 16px;
+}
+
+.multi-fields input {
+  flex: 1;
+}
+
+.placeorder-right {
+  flex: 1;
+  max-width: 500px;
+}
+
+.placeorder-right .cart-bottom-total {
+  background: #fff;
+  border-radius: 12px;
+  padding: 32px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 100px;
+}
+
+.placeorder-right .cart-bottom-total h2 {
+  color: #333;
+  font-size: 24px;
+  margin-bottom: 24px;
+  font-weight: 700;
+}
+
+.placeorder-right .cart-total-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #666;
+  padding: 14px 0;
+  font-size: 16px;
+}
+
+.placeorder-right .cart-total-details b {
+  color: #333;
+  font-size: 20px;
+}
+
+.placeorder-right hr {
+  height: 1px;
+  background: linear-gradient(to right, transparent, #e0e0e0, transparent);
+  border: none;
+  margin: 8px 0;
+}
+
+.placeorder-right button {
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 24px;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.placeorder-right button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 25px rgba(102, 126, 234, 0.4);
+}
+
+.placeorder-right button:active {
+  transform: translateY(0);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .placeorder {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .placeorder {
+    flex-direction: column;
+    margin-top: 80px;
+    padding: 0 12px;
+    gap: 24px;
+  }
+
+  .placeorder-left {
+    max-width: 100%;
+    padding: 24px;
+  }
+
+  .placeorder-left .title {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .placeorder-left input {
+    padding: 12px 14px;
+    font-size: 14px;
+    margin-bottom: 12px;
+  }
+
+  .multi-fields {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .placeorder-right {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .placeorder-right .cart-bottom-total {
+    padding: 24px;
+    position: static;
+  }
+
+  .placeorder-right .cart-bottom-total h2 {
+    font-size: 20px;
+  }
+
+  .placeorder-right .cart-total-details {
+    font-size: 14px;
+  }
+
+  .placeorder-right .cart-total-details b {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .placeorder-left {
+    padding: 20px;
+  }
+
+  .placeorder-left .title {
+    font-size: 22px;
+  }
+
+  .placeorder-right .cart-bottom-total {
+    padding: 20px;
+  }
+
+  .placeorder-right button {
+    padding: 14px;
+    font-size: 15px;
+  }
+}
+
+/* Add animation for form validation */
+.placeorder-left input:invalid:not(:placeholder-shown) {
+  border-color: #ff4444;
+}
+
+.placeorder-left input:valid:not(:placeholder-shown) {
+  border-color: #00c851;
+}
+
+/* Loading state for button (optional) */
+.placeorder-right button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Focus visible for accessibility */
+.placeorder-left input:focus-visible {
+  outline: 2px solid #667eea;
+  outline-offset: 2px;
+}

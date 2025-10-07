@@ -1,0 +1,47 @@
+
+.header{
+    height: 35vw;
+    marign: 30px auto;
+    background:url('header_img.png')no-repeat;
+    //background-size: contain;
+    position: relative;
+    border-radius: 20px;
+}
+.header-contents{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 1.5vw;
+    max-width: 50%;
+    left: 6vw;
+    bottom: 10%;
+    animation:fadeIn 3s;
+}
+.para{
+    color: white;
+    font-weight: 600;
+    font-size: clamp(14px, 1.1vw, 20px);
+}
+.slogan{
+    color: white;
+    font-size: 2.5vw;
+    font-weight: 600;
+}
+@media (max-width: 1050px) {
+
+.header-contents{
+max-width: 45%;
+}
+}
+@media (max-width: 750px) {
+.header-contents{
+max-width: 65%;
+}
+.header-contents p{
+    display: none;
+}
+.header-contents button{
+    padding: 2vw 4vw;
+}
+}
